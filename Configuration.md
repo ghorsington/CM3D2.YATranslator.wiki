@@ -8,7 +8,8 @@ Most options allow to specify one value or combine multiple values using `|`. Fo
 
 ## Available configuration options
 
-### `Load` (Default: `All`)
+### `Load`
+**(Default: `All`)**
 
 Specifies, which assets are loaded. Combine multiple values with `|`.
 
@@ -23,7 +24,8 @@ Value | Description
 
 ***
 
-### `Verbosity` (Default: `None`)
+### `Verbosity`
+**(Default: `None`)**
 
 Specifies, which messages are logged to the debug console. Combine multiple values with `|`.
 
@@ -37,7 +39,8 @@ Value | Description
 
 ***
 
-### `Dump` (Default: `None`)
+### `Dump`
+**(Default: `None`)**
 
 Specifies, which assets are [dumped](Translation-dumping). Combine multiple values with `|`.
 
@@ -51,7 +54,8 @@ Option | Description
 
 ***
 
-### `EnableStringReload` (Default: `False`)
+### `EnableStringReload`
+**(Default: `False`)**
 
 An optimization flag to prevent re-translating translated text.
 
