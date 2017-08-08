@@ -11,3 +11,4 @@
 
 **Help**
 * [Troubleshooting](Troubleshooting)
+* [Contributing](Contributing)
