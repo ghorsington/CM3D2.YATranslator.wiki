@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 YAT depends on the following programs/tools:
