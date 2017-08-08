@@ -12,7 +12,7 @@ In place of `<Assets>`, specify either one or multiple (separated by `|`) option
 
 Option | Description
 --- | ---
-(empty) | Will dump nothing
+`None` | Dump nothing
 `Strings` | Dumps strings that YAT fails to translate. Also dumps a level where the string was encountered.
 `Assets` | Dumps asset texture as a PNG file. The name of the file is the same that YAT uses to find the translated asset.
 `Textures` | Dumps textures as a PNG file. The name of the file is the same that YAT uses to find the translated texture.
