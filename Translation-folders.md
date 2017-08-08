@@ -1,0 +1,19 @@
+## Installing translations
+
+By default, YAT does not come with any translations. YAT uses the same translation structure as the Unified Translation Plug-in, so most community-provided translations can be used. If you wish to create own translations, YAT supports [asset dumping]() to easily acquire untranslated resources.
+
+## Translation structure
+
+All translations are placed into UnityInjector's `Config` folder.
+More specifically, the translations are divided into the following subfolders:
+
+* `Strings` - contains original-translation string pairs put into one or multiple text files.
+* `Assets` - contains translated common UI elements as PNG files
+* `Textures` - contains textures as PNG files
+
+When the game is launched, YAT searches for these directories from `UnityInjector\Config` folder and scans them recusively. All found assets are cached into memory.
+If these folders do not exist, YAT creates these folders automatically.
+
+**NOTE:** YAT will fail to load, if the `Config` directory is read-only.
+
+If [asset dumping]() is enabled, YAT will also create `TranslationDumps` folder that YAT will put in-game assets that it found, but failed to translate.
