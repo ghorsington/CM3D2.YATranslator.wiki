@@ -34,6 +34,12 @@ If the level is not specified, the translation will be loaded on **any level**. 
 
 When [dumping strings](), YAT will also dump a level on which the string occurred. **Note** that the same string may still occur on some other level as well.
 
+### RegEx translations
+
+YAT supports using **Reg**ular **Ex**pressions to translate strings. To use RegEx, prepend the translation line with a dollar sign (`$`). After that, `<Original>` is used as the RegEx string and `<Translation>` is used as the replacement text. In ´<Translation>´, you can use `$1`, `$2`, etc. to insert text from the original text captured in the RegEx's match groups.
+
+**NOTE:** Due to the nature of RegExes, YAT has to iterate through **every loaded** RegEx for a level to find a valid match. Thus it is best not to use RegExes overwhelmingly and avoid RegExes in translation files without [level restriction](#scene-levels).
+
 ### Example file names
 
 ```
