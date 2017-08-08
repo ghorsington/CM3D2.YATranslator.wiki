@@ -32,7 +32,7 @@ Just like the Unified Translation Plug-in, YAT allows to categorize translation 
 If you specify level categorization, YAT will load translations in a translation file **only** when CM3D2 will change its level to that specified in the file name. Use this to speed up YAT.
 If the level is not specified, the translation will be loaded on **any level**. Use this to translate some common UI elements or when the level is not known.
 
-When [dumping strings](), YAT will also dump a level on which the string occurred. **Note** that the same string may still occur on some other level as well.
+When [dumping resources](Resource-dumping), YAT will also dump a level on which the string occurred. **Note** that the same string may still occur on some other level as well.
 
 ### RegEx translations
 
@@ -71,7 +71,7 @@ When the game launches, YAT will scan `UnityInjector\Config\Assets` folder and a
 
 **File type:** PNG image (extension: `.png`)
 
-**File name:** Same as the asset's in-game name. The easiest way to acquire the name is through [logging]() or [dumping]().
+**File name:** Same as the asset's in-game name. The easiest way to acquire the name is through [logging]() or [dumping](Resource-dumping).
 
 **File contents:** Any valid encoding supported by PNG file format.
 
@@ -87,6 +87,6 @@ When the game launches, YAT will scan `UnityInjector\Config\Textures` folder and
 
 **File type:** PNG image (extension: `.png`)
 
-**File name:** The same as passed to `ImportCM.LoadTexture` method. The easiest way to acquire the name is through [logging]() or [dumping]().
+**File name:** The same as passed to `ImportCM.LoadTexture` method. The easiest way to acquire the name is through [logging]() or [dumping](Resource-dumping).
 
 **File contents:** Any valid encoding supported by PNG file format.
