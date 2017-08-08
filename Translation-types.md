@@ -29,7 +29,7 @@ Since a normal translation may contain myriad separate original-translated strin
 Almost every scene in CM3D2 (main menu, events, etc.) is a part of a group of similar scenes. Each group is denoted by an integer. Such integer is called a *level*.
 Just like the Unified Translation Plug-in, YAT allows to categorize translation files by levels. This is done by specifying the levels in the file name. Each level is separated by a hyphen (`-`). The level categorization itself is separated from the file name with a dot (`.`).
 
-If you specify level categorization, YAT will load the translations in the translation file **only** when CM3D2 will change its level. Use this to speed up YAT.
+If you specify level categorization, YAT will load translations in a translation file **only** when CM3D2 will change its level to that specified in the file name. Use this to speed up YAT.
 If the level is not specified, the translation will be loaded on **any level**. Use this to translate some common UI elements or when the level is not known.
 
 When [dumping strings](), YAT will also dump a level on which the string occurred. **Note** that the same string may still occur on some other level as well.
