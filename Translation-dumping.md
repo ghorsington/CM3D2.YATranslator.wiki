@@ -2,7 +2,7 @@ YAT allows save untranslated translations (strings, assets, textures). In this w
 
 ## Enabling dumping
 
-To enable dumping, add the following line to the [configuration file]():
+To enable dumping, add the following line to the [configuration file](Configuration):
 
 ```
 Dump=<Assets>
