@@ -14,4 +14,4 @@ Possible values:
 
 Value | Description
 --- | ---
-`Assets` | Loads [assets](../Translation-types#assets) from `UnityInjector\Config\Assets`.
+`Assets` | Loads [assets](Translation-types#assets) from `UnityInjector\Config\Assets`.
