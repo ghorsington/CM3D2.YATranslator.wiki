@@ -23,4 +23,4 @@ If [asset dumping]() is enabled, YAT will also create `TranslationDumps` folder 
 ## Reloading translation files in-game
 
 YAT allows to reload translation files while being in-game. While playing, press **F12** to reload the configuration file and all translation files. YAT will also attempt to reload all currently visible and previously replaces resources.
-However, by default immediate string reloading is disabled. If you are a translator, you will most likely want to enable it with [`EnableStringReload`]() option.
+However, by default immediate string reloading is disabled. If you are a translator, you will most likely want to enable it with [`EnableStringReload`](Configuration#enablestringreload) option.
