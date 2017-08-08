@@ -6,7 +6,8 @@ The tool is an open-source project dedicated to the public domain. It is an alte
 
 On this wiki you can find common plug-in related topics. Refer to the sidebar on the right for all available wiki pages.
 
-## Wiki is still Work In Progress
+## Quick links
 
-Note that the wiki is still new and does not contain all the information about the latest version of YAT.
-However, any contribution to the wiki is highly welcomed.
+### [Installation guide and requirements](Installation)
+### [Troubleshooting and common problems](Troubleshooting)
+### [How to contribute?](Contributing)
