@@ -8,3 +8,6 @@
 
 **Advanced features**
 * [Resource dumping](Resource-dumping)
+
+**Help**
+* [Troubleshooting](Troubleshooting)
