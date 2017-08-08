@@ -2,7 +2,7 @@ YAT's main purpose is to replace in-game resources, like strings, UI assets and 
 
 ## Installing translations
 
-By default, YAT does not come with any translations. YAT uses the same translation structure as the Unified Translation Plug-in, so most community-provided translations can be used. If you wish to create own translations, YAT supports [asset dumping]() to easily acquire untranslated resources.
+By default, YAT does not come with any translations. YAT uses the same translation structure as the Unified Translation Plug-in, so most community-provided translations can be used. If you wish to create own translations, YAT supports [resource dumping](Resource-dumping) to easily acquire untranslated resources.
 
 ## Translation structure
 
@@ -18,7 +18,7 @@ If these folders do not exist, YAT creates these folders automatically.
 
 > **NOTE:** YAT will fail to load, if the `Config` directory is read-only.
 
-If [asset dumping]() is enabled, YAT will also create `TranslationDumps` folder that YAT will put in-game assets that it found, but failed to translate.
+If [resource dumping](Resource-dumping) is enabled, YAT will also create `TranslationDumps` folder that YAT will put in-game assets that it found, but failed to translate.
 
 ## Reloading translation files in-game
 
