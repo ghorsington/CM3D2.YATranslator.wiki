@@ -20,7 +20,7 @@ Value | Description
 `Assets` | Loads [assets](Translation-types#assets) from `UnityInjector\Config\Assets`.
 `Strings` | Loads [strings](Translation-types#strings) from `UnityInjector\Config\Strings`.
 `Textures` | Loads [textures](Translation-types#textures) from `UnityInjector\Config\Textures`.
-`All` | Loads all assets. Same as `Assets | Strings | Textures`.
+`All` | Loads all assets. Same as  `Assets \| Strings \| Textures`
 
 ***
 
@@ -35,7 +35,7 @@ Value | Description
 `Assets` | Logs messages related to asset textures.
 `Strings` | Logs messages related to translatable strings.
 `Textures` | Logs messages related to textures.
-`All` | Logs everything. Same as `Assets | Strings | Textures`.
+`All` | Logs everything. Same as `Assets \| Strings \| Textures`.
 
 ***
 
