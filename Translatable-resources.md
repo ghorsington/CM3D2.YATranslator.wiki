@@ -59,6 +59,18 @@ translation1-2.txt        // ERROR: Will load for all levels instead of 1 and 2
 今日は	Good day
 ```
 
+## Voices
+
+Voices are in-game sounds that are internally marked as someone's voice. 
+
+### How voices are translated (basic idea)
+
+While YAT does not allow to replace sound files, it allows to transcript and translate them by name. When YAT loads, all voice transcripts are loaded alongside [strings](#strings). Then, when CM3D2 tries to play a sound file, it passes control to YAT which in turn attempts to **translate sound file name as a string**. Thus voice files are translated **as strings** using file name. You can acquire the file names by setting correct [verbosity level](Configuration#verbosity), enabling [untranslated subtitles](Subtitles#showing-file-names) or [dumping them like strings](Resource-dumping#enabling-dumping).
+
+### Voice file structure
+
+Voice files are translated as **strings** using file's **filename**. Thus the file structure is the same as in [strings](#translation-file-structure).
+
 ## Assets
 
 Assets are textures that are (usually) common UI elements used throughout CM3D2.
