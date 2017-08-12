@@ -54,9 +54,10 @@ Option | Description
 `Assets` | Dumps asset texture as a PNG file. The name of the file is the same that YAT uses to find the translated asset.
 `Textures` | Dumps textures as a PNG file. The name of the file is the same that YAT uses to find the translated texture.
 `TexSprites` | Dumps a texture that is used in some UIs. This just a special type of texture. The name of the file is the same that YAT uses to find the translated asset.
-`Voices` | Dumps **file names** of voices that are played. File names can be used alongside [strings](Translatable-resources#strings) to transcript and translate voices.
-
+`Voices` | Dumps voice files as **WAV** files that are played. Voices are dumped into `UnityInjector\Config\TranslationDumps\Audio`.
 ***
+
+> **NOTE:** Using `Voices` will dump voice files as lossless **WAV** files.
 
 ### `EnableStringReload`
 **(Default: `False`)**
