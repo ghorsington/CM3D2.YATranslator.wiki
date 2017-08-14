@@ -28,6 +28,7 @@ ReiPatcher build of YAT contains the following DLLs:
 
 To install, do the following:
 
+1. Remove previous translation loader (the patcher, hook and plug-in). You can leave the translations, as they will be used by YAT instead.
 1. Put `CM3D2.YATranslator.Hook.dll` to `<CM3D2 root>\CM3D2x(86/64)_Data\Managed`
 2. Put `CM3D2.YATranslator.Patch.dll` to folder that contains your ReiPatcher patches
 3. Put `CM3D2.YATranslator.Plugin.dll` to your `UnityInjector` folder
@@ -45,6 +46,7 @@ Sybaris build of YAT contains the following DLLs:
 
 To install, do the following:
 
+1. Remove previous translation loader (the patcher, hook and plug-in). You can leave the translations, as they will be used by YAT instead.
 1. Put `CM3D2.YATranslator.Hook.dll` to `<CM3D2 root>\Sybaris\Plugins\Managed`
 2. Put `CM3D2.YATranslator.Sybaris.Patcher.dll` to `<CM3D2 root>\Sybaris\Loader`
 3. Put `CM3D2.YATranslator.Plugin.dll` to `<CM3D2 root>\Sybaris\Plugins\UnityInjector`
