@@ -95,7 +95,7 @@ Thickness of the outline.
 ### `OutlineColor`
 **(Default: `RGBA(0.000, 0.000, 0.000, 1.000)`)**
 
-Color of the outline. **Must** be specified in format `RGBA(r, g, b, a)`, where `r`, `g`, `b` and `a` are respectively color's red, green, blue and alpha channel's value from `0.000` to `1.000`.
+Color of the outline. **Must** be specified in format `RGBA(r, g, b, a)`, where `r`, `g`, `b` and `a` are respectively color's red, green, blue and alpha channels' values from `0.000` to `1.000`.
 
 ***
 
