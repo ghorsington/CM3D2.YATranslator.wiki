@@ -55,9 +55,10 @@ Option | Description
 `Textures` | Dumps textures as a PNG file. The name of the file is the same that YAT uses to find the translated texture.
 `TexSprites` | Dumps a texture that is used in some UIs. This just a special type of texture. The name of the file is the same that YAT uses to find the translated asset.
 `Voices` | Dumps voice files as **WAV** files that are played. Voices are dumped into `UnityInjector\Config\TranslationDumps\Audio`.
-***
 
 > **NOTE:** Using `Voices` will dump voice files as lossless **WAV** files.
+
+***
 
 ### `EnableStringReload`
 **(Default: `False`)**
@@ -108,7 +109,7 @@ Font size of the subtitles.
 ### `FontColor`
 **(Default: `RGBA(1.000, 1.000, 1.000, 1.000)`)**
 
-Color of the font. **Must** be specified in format `RGBA(r, g, b, a)`, where `r`, `g`, `b` and `a` are respectively color's red, green, blue and alpha channel's value from `0.000` to `1.000`.
+Color of the font. **Must** be specified in format `RGBA(r, g, b, a)`, where `r`, `g`, `b` and `a` are respectively color's red, green, blue and alpha channels' values from `0.000` to `1.000`.
 
 ***
 
