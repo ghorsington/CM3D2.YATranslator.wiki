@@ -60,6 +60,27 @@ Option | Description
 
 ***
 
+### `MemoryOptimizations`
+**(Default: `None`)**
+
+Tells YAT to optimize string translation loading in certain ways.
+By default, YAT loads all possible string translations into memory when CM3D2 starts.
+You can use this option to restrict YAT to load only those strings that are necessary.
+
+Possible values (cannot be combined):
+
+Option | Description
+--- | ---
+`None` | No optimizations. YAT will load all translations into memory when CM3D2 starts.
+`LoadOnLevelChange` | YAT will load level-specific translations **only when the level changes**.
+`LoadOnTranslate` | YAT will load level-specific translations **the first time it tries to translate a string**.
+`Simple` | YAT will load level-specific translations **only when the level changes**. In addition, YAT will **unload** unused translations from memory.
+`Aggresive` | YAT will load level-specific translations **the first time it tries to translate a string**. In addition, YAT will **unload** unused translations from memory.
+
+**NOTE:** Optimizations do not affect global translations (the ones not given [level restriction](/Translatable-resources#scene-levels)) because YAT assumes that those strings may be present on any level. Thus, to achieve the best effect out of the optimizations, it is important to tag translation files appropriately.
+
+***
+
 ### `EnableStringReload`
 **(Default: `False`)**
 
