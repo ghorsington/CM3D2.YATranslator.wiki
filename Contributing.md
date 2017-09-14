@@ -10,7 +10,7 @@ After you fork, why not dig into the sources? YAT is released to the [public dom
 ## Pull requests
 
 After you have forked and worked on the source, why not include the edits to the main project?
-As of right now, there are no specific rules regarding pull requests just make sure that
+As of right now, there are no specific rules regarding pull requests. Just make sure that
 
 1. Your fork still compiles and produces a working plug-in
 2. You provide some kind of description of your edits
