@@ -28,7 +28,7 @@ ReiPatcher build of YAT contains the following DLLs:
 
 To install, do the following:
 
-1. Remove previous translation loader (the patcher, hook and plug-in). You can leave the translations, as they will be used by YAT instead.
+1. Remove any of previous translation loaders (the patcher, hook and plug-in). You can leave the translations, as they will be used by YAT instead.
 1. Put `CM3D2.YATranslator.Hook.dll` to `<CM3D2 root>\CM3D2x(86/64)_Data\Managed`
 2. Put `CM3D2.YATranslator.Patch.dll` to folder that contains your ReiPatcher patches
 3. Put `CM3D2.YATranslator.Plugin.dll` to your `UnityInjector` folder
@@ -53,7 +53,7 @@ To install, do the following:
 
 Here `<CM3D2 root>` is the folder where `CM3D2.exe` is located.
 
-## What next
+## What now?
 
 After you have placed the assemblies accordingly, run the game.
 If the plug-in launches successfully, the debug console should output messages starting with `Translation::`.
