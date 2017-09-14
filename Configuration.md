@@ -4,7 +4,7 @@ YAT is configured using INI configuration file provided by UnityInjector.
 
 The configuration file is located in `UnityInjector\Config\YATranslator.ini`. If the file does not exist, run the game once. This will create a default configuration file.
 
-Most options allow to specify one value or combine multiple values using `|`. For instance, `Strings | Assets` specifies both `Strings` and `Assets` values.
+Most options allow to combine multiple values using `|` operator. For instance, `Strings | Assets` specifies both `Strings` and `Assets` values.
 
 ## Available configuration options
 
