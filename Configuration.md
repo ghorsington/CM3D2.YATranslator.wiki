@@ -139,6 +139,8 @@ Color of the font. **Must** be specified in format `RGBA(r, g, b, a)`, where `r`
 
 Font style. All available font styles are found from [Unity's API](https://docs.unity3d.com/ScriptReference/FontStyle.html).
 
+***
+
 ### `TextAlignment`
 **(Default: `UpperCenter`)**
 
