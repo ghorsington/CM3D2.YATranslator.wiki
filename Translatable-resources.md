@@ -2,7 +2,7 @@ Here is the information about assets that YAT is able to translate.
 
 ## Strings
 
-Strings are arrays of character. That is, a string may be a number, a word, a sentence or an icon.
+Strings are arrays of characters. That is, a string may be a number, a word, a sentence or an icon.
 
 ### How strings are translated (basic idea)
 
