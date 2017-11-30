@@ -19,6 +19,7 @@ When the game launches, YAT will scan `UnityInjector\Config\Strings` folder and 
 * **a comment** if it starts with `;`. The comments are ignored.
 * **a translation** if it is of form `<Original>	<Translation>`. `<Original>` is the original text and `<Translation>` is the translation of the original text. The original and translation are separated by **one TAB**.
     * If `<Original>` starts with a dollar sign (`$`), it will be treated as a [RegEx translation](#regex-translations)
+    * CM3D2's template strings (with `[HF]` and `[SF]`) are supported in the in-game dialogs. YAT handles them as normal strings.
 
 Any other lines and incomplete translations (the ones without `<Translation>`) are automatically ignored.
 
