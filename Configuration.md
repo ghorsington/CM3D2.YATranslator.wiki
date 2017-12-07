@@ -171,6 +171,20 @@ If set to `True`, subtitles will be shown even if there is no matching translati
 
 If set to `False`, subtitles will be shown only for translated strings. In that case subtitles will be the translations themselves.
 
+***
+
+### `FontSizeVR`
+**(Default: `40`)**
+
+Font size of the subtitles when the game is in VR mode (ran with `/vr` switch).
+
+***
+
+### `TextOffsetVR`
+**(Default: `(0.0, 0.0)`)**
+
+Subtitle's placement offset from the specified `TextAlignment` when the game is in VR mode (ran with `/vr` switch). **Must** be of form `(x, y)`, where `x` and `y` are respectively offsets in x and y axes.
+
 ## `Clipboard` section
 
 ### `Enable`
