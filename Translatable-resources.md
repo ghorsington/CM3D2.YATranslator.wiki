@@ -76,6 +76,8 @@ Voice files are translated as **strings** using file's **filename**. Thus the fi
 
 Assets are textures that are (usually) common UI elements used throughout CM3D2.
 
+> **NOTE**: VPVR/KPVR UI elements are handled as [textures](#textures).
+
 ### How assets are translated
 
 When the game launches, YAT will scan `UnityInjector\Config\Assets` folder and all its subfolders. It reads every asset file and caches the file names and their paths into memory as a dictionary. After that, it waits for CM3D2 to create an UI element to translate. Therafter, when YAT encouters an in-game asset, it uses its texture name to find a file path from the dictionary. If such path is found, YAT loads the asset into memory as a texture and replaces the game's texture with the custom one.
