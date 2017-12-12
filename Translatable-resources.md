@@ -103,3 +103,7 @@ When the game launches, YAT will scan `UnityInjector\Config\Textures` folder and
 **File name:** The same as passed to `ImportCM.LoadTexture` method. The easiest way to acquire the name is through [logging]() or [dumping](Resource-dumping).
 
 **File contents:** Any valid encoding supported by PNG file format.
+
+### Note about VPVR/KPVR UI
+
+In CM3D2, UI elements for VPVR (and other VR-based DLC) are handled as textures, **not assets**. That is why the UI elements for such DLC must be placed into the `Textures` folder.
