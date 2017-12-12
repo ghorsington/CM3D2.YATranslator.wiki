@@ -56,5 +56,5 @@ Here `<CM3D2 root>` is the folder where `CM3D2.exe` is located.
 ## What now?
 
 After you have placed the assemblies accordingly, run the game.
-If the plug-in launches successfully, the debug console should output messages starting with `Translation::`.
+If the plug-in launches successfully, the debug console should output messages starting with `YATranslator::`.
 Next, consider [configuring](Configuration) the plug-in and [installing translations](Translations).
