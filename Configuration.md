@@ -90,6 +90,36 @@ If set to `True`, every time YAT will encounter a string that has been previousl
 
 If set to `False`, YAT will not re-translate strings, but reloading translation files will not update visible string translations until the in-game scene is reloaded manually.
 
+***
+
+### `DumpLevels`
+**(Default: `-1`)**
+
+If [`Dump`](#dump) is set to any other value than `None`, this option specifies which levels to dump strings from.
+If set to `-1`, YAT will dump assets from all levels. Any other positive integer specifies the level index.
+
+Multiple levels can be combined with `|`. For instance, `15|9|10` will make YAT dump assets from only levels 15, 9 and 10.
+
+***
+
+### `TextureNameTemplate`
+**(Default: `{NAME}`)**
+
+If [`Dump`](#dump) includes `Assets`, `Textures` or `TexSprites`, this option specifies the template for the assets' file names.
+
+The value must be a valid file name (i.e. it must not contain any [invalid characters](https://stackoverflow.com/a/31976060)).
+The template supports some variables by surrounding them with `{}`. Valid variables are:
+
+Variable | Description
+---|---
+`NAME` | Name of the texture as reported by the game.
+`HASH` | A special ID value computed from the name and the metadata.
+`METADATA` | Texture-specific information which varies from resource to another. Usually the name of the `GameObject` that owns the texture.
+`LEVEL` | Level index the texture was captured on.
+
+For instance, setting this option to `{NAME}_{HASH}@{LEVEL}` will save dumped assets with names like `AtlasCommon_32CDB08E1B9E7490@8.png`, `AtlasSceneEdit_4209AC888C3D23D8@9.png` etc.
+
+
 ## `Subtitles` section
 
 ### `Enable`
