@@ -1,3 +1,9 @@
+> # **Note**
+> You must **remove** TranslationPlus, UTP or any other translation loaders before installing YAT.  
+> YAT is a replacement for these tools. 
+>
+> The plug-in **will not work** properly if any other translation loaders are present at the same time.
+
 ## Requirements
 
 YAT depends on the following programs/tools:
