@@ -5,6 +5,7 @@ If you have any problems, refer first to this page.
 Before [reporting](Contributing#issues) an issue, make sure you have **at least** tried to do the following:
 
 1. You have **the latest YAT** that works with your version of CM3D2.
+1. You have TranslationPlus and UTP **removed**.
 2. You have **the latest** [requirements](Installation#requirements) installed.
 3. You **installed everything correctly**. Make sure you put the files as specified in the README or the [installation guide](Installation).
 4. Check if your issue is [already known](#common-issues-and-solutions).
@@ -13,6 +14,10 @@ Before [reporting](Contributing#issues) an issue, make sure you have **at least*
 If the issue is still unresolved, you may [report it](Contributing#issues).
 
 ## Common issues and solutions
+
+#### Skill icons are overlapping during Night Service; new game crashes before first maid edit
+
+You **must** remove TranslationPlus or UTP (whichever you have) before installing YAT. Go to your CM3D2 folder and remove any files starting with either `CM3D2.Translation` or `CM3D2.TranslationPlus`.
 
 #### `NullReferenceException`
 
