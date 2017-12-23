@@ -20,8 +20,24 @@ When the game launches, YAT will scan `UnityInjector\Config\Strings` folder and 
 * **a translation** if it is of form `<Original>	<Translation>`. `<Original>` is the original text and `<Translation>` is the translation of the original text. The original and translation are separated by **one TAB**.
     * If `<Original>` starts with a dollar sign (`$`), it will be treated as a [RegEx translation](#regex-translations)
     * CM3D2's template strings (with `[HF]` and `[SF]`) are supported in the in-game dialogs. YAT handles them as normal strings.
+    * **NOTE:** If `<Original>` or `<Translation>` contains any special characters (line breaks, tabs, etc; full list [below](#list-of-special-characters-that-must-be-escaped)), they must be escaped with the escape codes found [below](#list-of-special-characters-that-must-be-escaped).
+    * YAT **will remove any line breaks and trailing spaces** found in `<Original>` before attempting to translate it.
 
 Any other lines and incomplete translations (the ones without `<Translation>`) are automatically ignored.
+
+#### List of special characters that must be escaped
+
+| Escape code | Meaning |
+| --- | --- |
+| `\n` | Line break (aka. newline character) |
+| `\t` | Tab |
+| `\a` | Alarm (Hardware beep) |
+| `\b` | Back-space (Return) |
+| `\f` | Form-feed |
+| `\r` | Carriage return |
+| `\v` | "Vertical" tab |
+| `\0` | NULL character |
+
 
 ### Scene levels
 
@@ -58,6 +74,8 @@ translation1-2.txt        // ERROR: Will load for all levels instead of 1 and 2
 ; This is a comment
 
 今日は	Good day
+; Special characters, like newline (\n) and tab (\t) must be escaped in order to work in-game
+テスト	This\nis\na\ttest
 ```
 
 ## Voices
