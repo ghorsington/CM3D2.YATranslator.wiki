@@ -52,10 +52,19 @@ Sybaris build of YAT contains the following DLLs:
 
 To install, do the following:
 
+### Sybaris 2.0
+
 1. Remove previous translation loader (the patcher, hook and plug-in). You can leave the translations, as they will be used by YAT instead.
-1. Put `CM3D2.YATranslator.Hook.dll` to `<CM3D2 root>\Sybaris\Plugins\Managed`
+1. Put `CM3D2.YATranslator.Hook.dll` to `<CM3D2 root>\Sybaris`
+2. Put `CM3D2.YATranslator.Sybaris.Patcher.dll` to `<CM3D2 root>\Sybaris`
+3. Put `CM3D2.YATranslator.Plugin.dll` to `<CM3D2 root>\Sybaris\UnityInjector`
+
+### Sybaris 1.0
+
+1. Remove previous translation loader (the patcher, hook and plug-in). You can leave the translations, as they will be used by YAT instead.
+1. Put `CM3D2.YATranslator.Hook.dll` to to `<CM3D2 root>\Sybaris\Loader`
 2. Put `CM3D2.YATranslator.Sybaris.Patcher.dll` to `<CM3D2 root>\Sybaris\Loader`
-3. Put `CM3D2.YATranslator.Plugin.dll` to `<CM3D2 root>\Sybaris\Plugins\UnityInjector`
+3. Put `CM3D2.YATranslator.Plugin.dll` to `Sybaris\Plugins\UnityInjector`
 
 Here `<CM3D2 root>` is the folder where `CM3D2.exe` is located.
 
