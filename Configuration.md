@@ -81,14 +81,21 @@ Option | Description
 
 ***
 
-### `EnableStringReload`
+### `EnableTranslationReload`
 **(Default: `False`)**
 
-An optimization flag to prevent re-translating translated text.
+An optimization flag to prevent re-translating the scene.
 
-If set to `True`, every time YAT will encounter a string that has been previously translated, the plug-in will reverse the translation before translating the same string again. This is useful if the translation files are [reloaded in-game](Translations#reloading-translation-files-in-game), as this will update all visible string translations right away.
+If set to `True`, YAT will retranslate all assets (strings, textures) when key specified in `ReloadTranslationsKey` is pressed.
 
-If set to `False`, YAT will not re-translate strings, but reloading translation files will not update visible string translations until the in-game scene is reloaded manually.
+If set to `False`, YAT will not re-translate assets when `ReloadTranslationsKey`, but the configuration will still be reloaded.
+
+***
+
+### `ReloadTranslationsKey`
+**(Default: `F12`)**
+
+The [KeyCode](https://docs.unity3d.com/ScriptReference/KeyCode.html) that will trigger reloading the configuration and possibly other assets.
 
 ***
 
